@@ -1,0 +1,27 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Application xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="App1_7.App">
+    <Application.Resources>
+        <Color x:Key="BackgroundColorWhiteTheme">#F0F0F0</Color>
+        <Color x:Key="BackgroundColorNightTheme">#1E1E1E</Color>
+        <Color x:Key="TextColorWhiteTheme">#000000</Color>
+        <Color x:Key="TextColorNightTheme">#FFFFFF</Color>
+
+        <Style x:Key="WhiteThemeTextStyle" TargetType="Label">
+            <Setter Property="TextColor" Value="{StaticResource TextColorWhiteTheme}" />
+        </Style>
+        
+        <Style x:Key="NightThemeTextStyle" TargetType="Label">
+            <Setter Property="TextColor" Value="{StaticResource TextColorNightTheme}" />
+        </Style>
+
+        <Style x:Key="WhiteThemeBgStyle" TargetType="ContentPage">
+            <Setter Property="BackgroundColor" Value="{StaticResource BackgroundColorWhiteTheme}" />
+        </Style>
+
+        <Style x:Key="NightThemeBgStyle" TargetType="ContentPage">
+            <Setter Property="BackgroundColor" Value="{StaticResource BackgroundColorNightTheme}" />
+        </Style>
+    </Application.Resources>
+</Application>

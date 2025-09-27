@@ -1,0 +1,14 @@
+# Build artifacts
+bin/
+obj/
+
+# VS cache
+.vs/
+
+# User-specific files
+*.user
+*.suo
+*.userprefs
+
+# Xamarin auto-generated
+**/Resources/Resource.designer.cs
